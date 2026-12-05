@@ -223,7 +223,7 @@ function App() {
                   Exploring Earth analogues that can help inform future human exploration of the Moon and Mars.
                 </p>
                 <p className="founders">
-                  Co-founded by Bhavya Thakor & Tuhin Ahmed · equal 50/50 co-founders
+                  Collaborative project
                 </p>
               </button>
 
