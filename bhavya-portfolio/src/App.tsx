@@ -158,10 +158,8 @@ function App() {
           </div>
 
         <div className="portrait-wrap">
-  <div className="portrait-placeholder portrait-photo hero-name-block">
-    <span>BHAVYA</span>
-    <span>THAKOR.</span>
-    <small>RESEARCHER · WRITER · BUILDER</small>
+  <div className="portrait-placeholder">
+    <span className="portrait-initial">B</span>
   </div>
 </div>
 
