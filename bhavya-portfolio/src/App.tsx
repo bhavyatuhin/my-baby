@@ -157,7 +157,13 @@ function App() {
             <span>Personal portfolio</span>
           </div>
 
-        
+        <div className="portrait-wrap">
+  <div className="portrait-placeholder portrait-photo hero-name-block">
+    <span>BHAVYA</span>
+    <span>THAKOR.</span>
+    <small>RESEARCHER · WRITER · BUILDER</small>
+  </div>
+</div>
 
             <div className="hero-copy">
         
@@ -235,7 +241,7 @@ function App() {
                       Paradigm Shift investigates places on Earth that can serve as analogues for lunar and Martian environments, helping frame questions around terrain, geology, resources and future exploration.
                     </p>
                     <p className="founders">
-                      Co-founded by Bhavya Thakor and Tuhin Ahmed as equal 50/50 co-founders.
+                      A collaborative project developed by its project team.
                     </p>
                     <a
                       className="text-link"
