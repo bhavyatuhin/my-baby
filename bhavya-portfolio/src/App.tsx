@@ -156,7 +156,7 @@ function App() {
             <span>Bhavya Thakor</span>
             <span>Personal portfolio</span>
           </div>
-
+<div className="hero-layout">
         <div className="portrait-wrap">
   <div className="portrait-placeholder">
     <span className="portrait-initial">B</span>
