@@ -314,7 +314,7 @@ function App() {
                   An AI-powered multilingual disaster-intelligence project designed around language access and information exchange.
                 </p>
                 <p className="founders">
-                  Co-founded by Bhavya Thakor & Tuhin Ahmed · equal 50/50 co-founders
+                  Collaborative project
                 </p>
               </button>
 
@@ -326,7 +326,7 @@ function App() {
                       BANGUJ Bridge / Veritas AI is one project: an AI-powered multilingual disaster-intelligence initiative. The portfolio presents the project under this combined name.
                     </p>
                     <p className="founders">
-                      Co-founded by Bhavya Thakor and Tuhin Ahmed as equal 50/50 co-founders.
+                      A collaborative project developed by its project team.
                     </p>
                     <a
                       className="text-link"
