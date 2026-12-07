@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">BANGUJ Bridge — multilingual response network</title><desc id="desc">A dark cartographic illustration of South Asia with connected emergency information nodes, signal rings and Bengali and Gujarati script.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081a2a"/><stop offset=".55" stop-color="#173b55"/><stop offset="1" stop-color="#101a2a"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#e4a65b" stop-opacity=".55"/><stop offset="1" stop-color="#e4a65b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="land" x2="0" y2="1"><stop stop-color="#66899a" stop-opacity=".45"/><stop offset="1" stop-color="#263f50" stop-opacity=".08"/></linearGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#9eb9c8" stroke-opacity=".12" stroke-width="1"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1400" height="760" fill="url(#bg)"/><rect width="1400" height="760" fill="url(#grid)"/>
+<circle cx="960" cy="330" r="260" fill="url(#glow)" filter="url(#blur)"/>
+<g fill="none" stroke="#a9c3d0" stroke-opacity=".24" stroke-width="2">
+ <path d="M-30 170C180 80 290 100 430 180S690 280 840 180 1150 80 1440 150"/>
+ <path d="M-40 240C160 150 300 170 450 250S700 350 860 250 1160 150 1440 220"/>
+ <path d="M-30 550C170 450 320 470 470 540S720 650 890 550 1170 450 1440 520"/>
+ <path d="M-20 620C190 520 330 540 480 610S730 720 900 620 1170 520 1440 590"/>
+</g>
+<path d="M470 95l95 18 64 48 20 58 70 33 30 64-22 55 50 45-18 62-58 22-18 73-58 38-38 73-48 7-27-54-48-27-17-76-50-41-8-62-63-37-12-57 35-46-12-57 48-54 15-83z" fill="url(#land)" stroke="#a7c5d2" stroke-opacity=".62" stroke-width="3"/>
+<path d="M760 360l72 22 40 57-8 76-42 44-13 78-52 25-40-54 6-74-38-50 15-67z" fill="#7394a1" fill-opacity=".18" stroke="#a7c5d2" stroke-opacity=".4" stroke-width="2"/>
+<g fill="none" stroke="#e5ad67" stroke-width="3" stroke-opacity=".8">
+ <path d="M350 410Q590 150 840 290T1190 370"/><path d="M350 410Q640 620 920 490T1190 370"/><path d="M570 170Q740 280 920 490"/>
+</g>
+<g fill="#f3c17d" stroke="#fff1d5" stroke-width="3">
+ <circle cx="350" cy="410" r="8"/><circle cx="570" cy="170" r="8"/><circle cx="840" cy="290" r="10"/><circle cx="920" cy="490" r="8"/><circle cx="1190" cy="370" r="9"/>
+</g>
+<g fill="none" stroke="#f3b76c" stroke-opacity=".7"><circle cx="840" cy="290" r="45"/><circle cx="840" cy="290" r="78"/><circle cx="840" cy="290" r="112"/></g>
+<g font-family="Georgia,serif" fill="#e8f0f2" opacity=".78"><text x="110" y="180" font-size="88">અ</text><text x="1190" y="590" font-size="92">অ</text></g>
+<g fill="#d9e5e9" font-family="Arial,sans-serif"><text x="72" y="650" font-size="20" letter-spacing="7" opacity=".68">LANGUAGE · ACCESS · RESPONSE</text><text x="72" y="705" font-size="38" font-weight="700" letter-spacing="3">BANGUJ BRIDGE</text></g>
+<path d="M72 610h125" stroke="#e5ad67" stroke-width="4"/>
+</svg>
