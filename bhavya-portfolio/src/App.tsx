@@ -80,7 +80,7 @@ function App() {
 
   useEffect(() => {
     const targets = document.querySelectorAll(
-      '.section-intro, .project-card, .liminal-feature, .publication-feature, .article-feature, .timeline-row, .speaking-feature, .music-panel, .music-note, .interest-card, .appointment-evidence, .about-main'
+      '.section-intro, .liminal-feature, .publication-feature, .article-feature, .timeline-row, .speaking-feature, .music-panel, .music-note, .interest-card, .appointment-evidence, .about-main'
     );
     targets.forEach((target) => target.setAttribute('data-reveal', ''));
     const observer = new IntersectionObserver(
