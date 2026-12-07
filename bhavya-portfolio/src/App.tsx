@@ -55,7 +55,7 @@ function App() {
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 70);
-      const ids = ['home', 'work', 'research', 'credentials', 'speaking', 'interests', 'about'];
+      const ids = ['home', 'work', 'liminal', 'research', 'credentials', 'speaking', 'interests', 'about'];
       let current = 'home';
 
       for (const id of ids) {
@@ -83,6 +83,7 @@ function App() {
 
   const nav = [
     ['work', 'Selected work'],
+    ['liminal', 'Founded & built'],
     ['research', 'Research & writing'],
     ['credentials', 'Credentials'],
     ['speaking', 'Speaking & debate'],
@@ -365,9 +366,43 @@ function App() {
           </p>
         </section>
 
-        <section className="section research-section" id="research">
+
+        <section className="section liminal-section" id="liminal">
           <SectionIntro
             number="02"
+            kicker="An independent creation"
+            title="Founded & built"
+            note="A website founded and built by Bhavya Thakor."
+          />
+
+          <article className="liminal-feature">
+            <div className="liminal-art" aria-hidden="true">
+              <span className="liminal-art-kicker">AN INDEPENDENT WEBSITE</span>
+              <span className="liminal-wordmark">liminal<span>.</span></span>
+              <span className="liminal-art-foot">A new digital venture</span>
+            </div>
+            <div className="liminal-copy">
+              <p className="eyebrow">Founder · Builder</p>
+              <h3>Liminal</h3>
+              <p className="liminal-byline">Founded and built by Bhavya Thakor</p>
+              <p>
+                An independent website created and founded by Bhavya. Explore the live project to experience it directly.
+              </p>
+              <a
+                className="text-link"
+                href="https://liminal-wine.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Visit Liminal <ExternalLink size={16} />
+              </a>
+            </div>
+          </article>
+        </section>
+
+        <section className="section research-section" id="research">
+          <SectionIntro
+            number="03"
             kicker="Ideas in print"
             title="Research & publications"
             note="Writing, inquiry and ideas shared beyond the page."
@@ -444,7 +479,7 @@ function App() {
 
         <section className="section credentials-section" id="credentials">
           <SectionIntro
-            number="03"
+            number="04"
             kicker="Milestones & evidence"
             title="Certificates & credentials"
             note="A selected record of awards, selections and formal offers. Original documents are kept intact."
@@ -464,7 +499,7 @@ function App() {
 
         <section className="section speaking-section" id="speaking">
           <SectionIntro
-            number="04"
+            number="05"
             kicker="Dialogue & expression"
             title="Public speaking & debate"
             note="A dedicated space for speaking experiences, debate competitions, participation and recognition."
@@ -504,7 +539,7 @@ function App() {
 
         <section className="section interests-section" id="interests">
           <SectionIntro
-            number="05"
+            number="06"
             kicker="Beyond the page"
             title="Achievements & interests"
             note="A glimpse of the interests, skills and involvement that shape how I learn and contribute."
@@ -588,7 +623,7 @@ function App() {
         <section className="about-section" id="about">
           <div className="about-side">
             <span className="eyebrow">A little about me</span>
-            <span className="about-number">06</span>
+            <span className="about-number">07</span>
           </div>
 
           <div className="about-main">
