@@ -230,6 +230,35 @@ function App() {
           </div>
         </div>
 
+        <section className="portfolio-index" aria-label="Portfolio overview">
+          <div className="index-heading">
+            <span className="index-kicker">THE PORTFOLIO, AT A GLANCE</span>
+            <p>Different interests. One evolving body of work.</p>
+          </div>
+          <div className="index-grid">
+            <button className="index-tile index-tile-work" onClick={() => jump('work')}>
+              <span className="index-tile-number">01 / BUILD</span>
+              <strong>Ideas made tangible</strong>
+              <span className="index-tile-foot">Projects & digital ventures <ArrowUpRight size={16} /></span>
+            </button>
+            <button className="index-tile index-tile-research" onClick={() => jump('research')}>
+              <span className="index-tile-number">02 / THINK</span>
+              <strong>Questions worth asking</strong>
+              <span className="index-tile-foot">Research & writing <ArrowUpRight size={16} /></span>
+            </button>
+            <button className="index-tile index-tile-voice" onClick={() => jump('speaking')}>
+              <span className="index-tile-number">03 / SPEAK</span>
+              <strong>Ideas with a voice</strong>
+              <span className="index-tile-foot">Speaking & debate <ArrowUpRight size={16} /></span>
+            </button>
+            <button className="index-tile index-tile-life" onClick={() => jump('music')}>
+              <span className="index-tile-number">04 / EXPLORE</span>
+              <strong>Beyond the work</strong>
+              <span className="index-tile-foot">Music & interests <ArrowUpRight size={16} /></span>
+            </button>
+          </div>
+        </section>
+
         <section className="section work-section" id="work">
           <SectionIntro
             number="01"
