@@ -179,7 +179,7 @@ function App() {
         <section className="hero" id="home">
           <div className="hero-topline">
             <span>Bhavya Thakor</span>
-            <span>Personal portfolio</span>
+            <span>Curiosity, in practice · 2026</span>
           </div>
 <div className="hero-layout">
         <div className="portrait-wrap">
@@ -194,12 +194,12 @@ function App() {
            
               <p className="eyebrow">Student · Public Speaker · Leader · Singer · Builder</p>
               <h1>
-                Curious mind.
+                Ideas in
                 <br />
-                <em>Considered action.</em>
+                <em>motion.</em>
               </h1>
               <p className="hero-intro">
-                I’m Bhavya Thakor — a student drawn to research, public speaking, leadership and building thoughtful projects. I like turning questions into ideas, and ideas into work that can make a difference.
+                I’m Bhavya Thakor — a student, public speaker, leader, singer and builder. I’m drawn to questions that matter, ideas worth sharing and projects that turn curiosity into something real.
               </p>
               <div className="hero-identity" aria-label="Areas of interest">
                 <span>Public speaking</span><span>Leadership</span><span>Research & ideas</span><span>Music & building</span>
@@ -233,7 +233,7 @@ function App() {
         <section className="portfolio-index" aria-label="Portfolio overview">
           <div className="index-heading">
             <span className="index-kicker">THE PORTFOLIO, AT A GLANCE</span>
-            <p>Different interests. One evolving body of work.</p>
+            <p>A living index of ideas, projects and the things that move me.</p>
           </div>
           <div className="index-grid">
             <button className="index-tile index-tile-work" onClick={() => jump('work')}>
@@ -264,7 +264,7 @@ function App() {
             number="01"
             kicker="A closer look"
             title="Selected work"
-            note="Two collaborative projects built around research, technology and problem-solving."
+            note="From planetary exploration to multilingual emergency information — two projects shaped by curiosity and collaboration."
           />
 
           <div className="project-grid">
@@ -586,7 +586,7 @@ function App() {
             number="04"
             kicker="Milestones & evidence"
             title="Certificates & credentials"
-            note="A selected record of awards, selections and formal offers. Original documents are kept intact."
+            note="A documented record of recognition, opportunities and work worth keeping."
           />
 
           <div className="timeline">
@@ -606,7 +606,7 @@ function App() {
             number="05"
             kicker="Dialogue & expression"
             title="Public speaking & debate"
-            note="A dedicated space for speaking experiences, debate competitions, participation and recognition."
+            note="Making a case, finding the words and learning to hold a room."
           />
 
           <div className="speaking-feature">
