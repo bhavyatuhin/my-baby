@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">Women’s safety research — editorial illustration</title><desc id="desc">A warm sepia illustration of a woman standing before an Indian city skyline, with layered paper textures and architectural silhouettes.</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#d9c8ae"/><stop offset=".52" stop-color="#9b8068"/><stop offset="1" stop-color="#4b4038"/></linearGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9a48a"/><stop offset="1" stop-color="#64584c"/></linearGradient>
+ <pattern id="grain" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 8h34M0 27h34" stroke="#fff" stroke-opacity=".07"/><circle cx="8" cy="15" r="1" fill="#392f27" opacity=".12"/><circle cx="26" cy="3" r="1" fill="#392f27" opacity=".12"/></pattern>
+</defs>
+<rect width="1400" height="760" fill="url(#paper)"/><rect width="1400" height="760" fill="url(#grain)"/>
+<circle cx="1030" cy="160" r="210" fill="#f0dfc6" opacity=".18"/>
+<path d="M0 440L100 370 175 400 250 310 340 385 430 330 520 420 610 350 700 405 800 300 890 390 970 320 1060 390 1160 300 1250 370 1400 285V760H0Z" fill="#41382f" opacity=".36"/>
+<g fill="#51453a" opacity=".7">
+ <path d="M80 470V315h110v155zm18-155l37-62 37 62zM245 470V285h145v185zm20-185l52-80 53 80zM455 470V340h90v130zm5-130l40-55 40 55zM1010 470V270h145v200zm18-200l54-90 54 90zM1190 470V330h120v140zm8-140l52-67 52 67z"/>
+ <path d="M0 490H1400V760H0Z" opacity=".48"/>
+</g>
+<g fill="#d7c4a8" opacity=".55"><path d="M100 350h18v24h-18zm40 0h18v24h-18zm-40 48h18v24h-18zm180-105h22v28h-22zm48 0h22v28h-22zm-48 52h22v28h-22zm725-20h22v28h-22zm48 0h22v28h-22z"/></g>
+<path d="M0 610Q300 560 560 620T1080 600T1400 620V760H0Z" fill="#2e2925" opacity=".3"/>
+<!-- lone figure, viewed from behind -->
+<path d="M545 760c18-132 38-226 106-271 33-22 83-23 117 0 70 48 91 148 109 271z" fill="#2f2926"/>
+<path d="M640 515c-12-32-18-66-12-101 8-47 36-77 75-77s69 32 77 77c6 35 0 69-13 101-30 26-96 26-127 0z" fill="#40352e"/>
+<path d="M624 520c-40 34-58 93-68 150l62 90h196l61-90c-11-57-29-116-68-150-37 37-146 39-183 0z" fill="#82705f"/>
+<path d="M632 526l72 90 74-90 26 22-93 125-104-125z" fill="#b9a187" opacity=".72"/>
+<!-- paper placard, deliberately unlettered -->
+<g transform="translate(1030 355) rotate(-7)"><rect x="0" y="0" width="260" height="205" rx="3" fill="#e1d2bb" opacity=".88"/><path d="M30 45h200M30 72h170M30 99h188M30 126h150" stroke="#7d6754" stroke-width="5" opacity=".32"/><path d="M30 160h95" stroke="#9c5b42" stroke-width="6" opacity=".65"/></g>
+<g fill="#e8d9c2" opacity=".22"><path d="M0 0h1400v18H0zM0 742h1400v18H0z"/></g>
+</svg>
