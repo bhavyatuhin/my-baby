@@ -372,7 +372,7 @@ function App() {
             number="02"
             kicker="An independent creation"
             title="Founded & built"
-            note="A website founded and built by Bhavya Thakor."
+            note="Independent and collaborative websites founded, shaped and built through hands-on work."
           />
 
           <article className="liminal-feature">
