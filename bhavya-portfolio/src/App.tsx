@@ -181,7 +181,8 @@ function App() {
             <span>Bhavya Thakor</span>
             <span>Curiosity, in practice · 2026</span>
           </div>
-<div className="portrait-wrap">
+          <div className="hero-layout">
+            <div className="portrait-wrap">
   <img
     className="hero-portrait"
     src="/assets/bhavya-portrait.jpg.jpeg"
