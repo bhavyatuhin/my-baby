@@ -280,6 +280,7 @@ function App() {
                     src="/assets/paradigm-shift-cover.png"
                     alt="Earth, Moon and Mars in a cinematic space landscape"
                   />
+                  <span className="project-brand-stamp nasa-stamp"><b>NASA</b><small>SPACE APPS</small></span>
                   <span className="image-index">01 / SPACE</span>
                 </div>
 
@@ -364,10 +365,8 @@ function App() {
                 aria-expanded={expandedProject === 'bridge'}
               >
                 <div className="bridge-art">
-                  <span className="bridge-orbit orbit-one" />
-                  <span className="bridge-orbit orbit-two" />
-                  <span className="bridge-glyph">અ</span>
-                  <span className="bridge-glyph second">অ</span>
+                  <img className="bridge-art-image" src="/assets/banguj-bridge-cover.svg" alt="Illustrated multilingual disaster information network across South Asia" />
+                  <span className="project-brand-stamp bridge-stamp"><b>અ · অ</b><small>VERITAS AI</small></span>
                   <span className="bridge-art-label">LANGUAGE · ACCESS · RESPONSE</span>
                 </div>
 
@@ -551,6 +550,7 @@ function App() {
 
           <div className={`article-feature research-item ${researchFilter === 'creative' ? 'is-filtered-out' : ''}`}>
             <div className="article-visual">
+              <img className="article-wallpaper" src="/assets/women-safety-research-cover.svg" alt="Editorial illustration of a woman facing a city skyline, representing public safety and lived experience" />
               <span className="article-number">ESSAY / 01</span>
               <span className="article-quote">
                 “Protected on paper.
