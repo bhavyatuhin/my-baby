@@ -659,6 +659,10 @@ function App() {
           BT<span>.</span>
         </a>
         <p>Made with curiosity and care.</p>
+        <a className="footer-contact" href="mailto:tales.bhavya@gmail.com">
+          <span>Contact</span>
+          tales.bhavya@gmail.com
+        </a>
         <a
           href="#home"
           onClick={(e) => {
