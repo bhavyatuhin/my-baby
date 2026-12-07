@@ -184,7 +184,7 @@ function App() {
 <div className="portrait-wrap">
   <img
     className="hero-portrait"
-    src="/assets/bhavya-portrait.jpg"
+    src="/assets/bhavya-portrait.jpg.jpeg"
     alt="Bhavya Thakor"
   />
 </div>
