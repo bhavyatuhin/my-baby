@@ -58,7 +58,7 @@ function App() {
       setScrolled(window.scrollY > 70);
       const scrollable = document.documentElement.scrollHeight - window.innerHeight;
       setScrollProgress(scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0);
-      const ids = ['home', 'work', 'liminal', 'research', 'credentials', 'speaking', 'interests', 'about'];
+      const ids = ['home', 'work', 'liminal', 'research', 'credentials', 'speaking', 'music', 'interests', 'about'];
       let current = 'home';
 
       for (const id of ids) {
@@ -79,7 +79,7 @@ function App() {
 
   useEffect(() => {
     const targets = document.querySelectorAll(
-      '.section-intro, .project-card, .liminal-feature, .publication-feature, .article-feature, .timeline-row, .speaking-feature, .interest-card, .appointment-evidence, .about-main'
+      '.section-intro, .project-card, .liminal-feature, .publication-feature, .article-feature, .timeline-row, .speaking-feature, .music-panel, .music-note, .interest-card, .appointment-evidence, .about-main'
     );
     targets.forEach((target) => target.setAttribute('data-reveal', ''));
     const observer = new IntersectionObserver(
@@ -108,6 +108,7 @@ function App() {
     ['research', 'Research & writing'],
     ['credentials', 'Credentials'],
     ['speaking', 'Speaking & debate'],
+    ['music', 'Music & expression'],
     ['interests', 'Beyond the page'],
     ['about', 'About'],
   ];
@@ -583,9 +584,55 @@ function App() {
           </div>
         </section>
 
-        <section className="section interests-section" id="interests">
+        <section className="section music-section" id="music">
           <SectionIntro
             number="06"
+            kicker="A life beyond the to-do list"
+            title="Music, melody & expression"
+            note="A little space for the songs, sounds and creative moments she loves."
+          />
+
+          <div className="music-panel">
+            <div className="music-art" aria-hidden="true">
+              <span className="music-art-kicker">A PERSONAL PLAYLIST, IN SPIRIT</span>
+              <div className="music-orbit orbit-a" />
+              <div className="music-orbit orbit-b" />
+              <div className="music-note-symbol">♪</div>
+              <div className="music-string string-one" />
+              <div className="music-string string-two" />
+              <div className="music-string string-three" />
+              <span className="music-art-caption">Find a little rhythm in every day</span>
+            </div>
+            <div className="music-copy">
+              <p className="eyebrow">The creative side</p>
+              <h3>Some feelings are better sung.</h3>
+              <p>
+                Music is one of the things Bhavya genuinely loves. Whether she is singing a favourite song or spending time with her guitar, it is a way to unwind, express herself and enjoy the moment.
+              </p>
+              <div className="music-notes">
+                <div className="music-note">
+                  <span className="music-note-icon">♪</span>
+                  <div>
+                    <strong>Singing</strong>
+                    <p>For the melodies, lyrics and songs that stay with her.</p>
+                  </div>
+                </div>
+                <div className="music-note">
+                  <span className="music-note-icon">♫</span>
+                  <div>
+                    <strong>Guitar</strong>
+                    <p>For the joy of playing, practising and finding a rhythm of her own.</p>
+                  </div>
+                </div>
+              </div>
+              <p className="music-signoff">A different kind of creativity. Just as meaningful.</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="section interests-section" id="interests">
+          <SectionIntro
+            number="07"
             kicker="Beyond the page"
             title="Achievements & interests"
             note="A glimpse of the interests, skills and involvement that shape how I learn and contribute."
@@ -669,7 +716,7 @@ function App() {
         <section className="about-section" id="about">
           <div className="about-side">
             <span className="eyebrow">A little about me</span>
-            <span className="about-number">07</span>
+            <span className="about-number">08</span>
           </div>
 
           <div className="about-main">
