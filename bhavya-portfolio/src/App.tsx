@@ -268,11 +268,14 @@ function App() {
                   <div>
                     <span className="detail-label">The project</span>
                     <p>
-                      Paradigm Shift investigates places on Earth that can serve as analogues for lunar and Martian environments, helping frame questions around terrain, geology, resources and future exploration.
+                      Paradigm Shift explores how locations on Earth can be compared with potential lunar and Martian base environments. It brings planetary reference data into an accessible exploration experience, helping visitors investigate terrain, temperature and environmental similarities.
                     </p>
-                    <p className="founders">
-                      A collaborative project developed by its project team.
-                    </p>
+                    <div className="case-study-grid">
+                      <div className="case-study-block"><span className="detail-label">The question</span><p>What can Earth’s environments teach us when assessing places for future human exploration beyond our planet?</p></div>
+                      <div className="case-study-block"><span className="detail-label">The approach</span><p>Combine planetary datasets and Earth-observation references in an interactive map-led experience, so comparisons can be explored rather than presented as a single unexplained score.</p></div>
+                      <div className="case-study-block"><span className="detail-label">Evidence & honesty</span><p>Uses NASA POWER, MOLA, LOLA, GIBS and Trek references. The 1,800-cell scan is a synthetic demonstration, not a real-world discovery or a live scientific survey.</p></div>
+                    </div>
+                    <p className="founders">A collaborative project developed by its project team. The portfolio recognises Bhavya’s participation without claiming sole authorship.</p>
                     <a
                       className="text-link"
                       href={links.paradigmShift}
@@ -355,11 +358,14 @@ function App() {
                   <div className="project-detail-copy">
                     <span className="detail-label">The project</span>
                     <p>
-                      BANGUJ Bridge / Veritas AI is one project: an AI-powered multilingual disaster-intelligence initiative. The portfolio presents the project under this combined name.
+                      BANGUJ Bridge is a multilingual disaster-information platform developed during the Veritas AI International High School Hackathon. Its central idea is simple: critical information is only useful when people can understand and act on it.
                     </p>
-                    <p className="founders">
-                      A collaborative project developed by its project team.
-                    </p>
+                    <div className="case-study-grid">
+                      <div className="case-study-block"><span className="detail-label">The challenge</span><p>Disaster notices can be difficult to use when information is fragmented or written in a language a community does not understand.</p></div>
+                      <div className="case-study-block"><span className="detail-label">What was built</span><p>Regional earthquake information, location filters, English/Bengali/Gujarati interfaces, and notice-language detection and comparison.</p></div>
+                      <div className="case-study-block"><span className="detail-label">Recognition</span><p>Veritas AI Distinction Award and a $750 scholarship, following an international hackathon with submissions from more than 75 countries.</p></div>
+                    </div>
+                    <p className="founders">A collaborative project developed by its project team. Contributions are represented as team work, not sole authorship.</p>
                     <a
                       className="text-link"
                       href={links.bangUjBridge}
