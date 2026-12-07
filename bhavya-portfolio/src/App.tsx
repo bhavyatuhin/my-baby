@@ -192,17 +192,17 @@ function App() {
         
 
            
-              <p className="eyebrow">Student · researcher · builder · storyteller</p>
+              <p className="eyebrow">Student · Public Speaker · Leader · Singer · Builder</p>
               <h1>
-                Curious by nature.
+                Curious mind.
                 <br />
-                <em>Driven by ideas.</em>
+                <em>Considered action.</em>
               </h1>
               <p className="hero-intro">
-                I’m Bhavya Thakor — exploring the places where research, technology, writing and leadership meet, and turning the questions that interest me into work I can share.
+                I’m Bhavya Thakor — a student drawn to research, public speaking, leadership and building thoughtful projects. I like turning questions into ideas, and ideas into work that can make a difference.
               </p>
               <div className="hero-identity" aria-label="Areas of interest">
-                <span>Research & inquiry</span><span>Technology & ideas</span><span>Writing & expression</span><span>Music & creativity</span>
+                <span>Public speaking</span><span>Leadership</span><span>Research & ideas</span><span>Music & building</span>
               </div>
               <button className="text-link" onClick={() => jump('work')}>
                 Explore selected work <ArrowDownRight size={18} />
@@ -222,6 +222,13 @@ function App() {
             </span>
           </div>
         </section>
+
+        <div className="identity-marquee" aria-label="Student, public speaker, leader, singer and builder">
+          <div className="identity-marquee-track">
+            <span>STUDENT</span><i>✳</i><span>PUBLIC SPEAKER</span><i>✳</i><span>LEADER</span><i>✳</i><span>SINGER</span><i>✳</i><span>BUILDER</span><i>✳</i>
+            <span>STUDENT</span><i>✳</i><span>PUBLIC SPEAKER</span><i>✳</i><span>LEADER</span><i>✳</i><span>SINGER</span><i>✳</i><span>BUILDER</span><i>✳</i>
+          </div>
+        </div>
 
         <section className="section work-section" id="work">
           <SectionIntro
