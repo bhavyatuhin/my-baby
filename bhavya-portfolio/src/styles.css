@@ -1611,3 +1611,33 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--signal);outline-off
   .hero h1{font-size:76px}
   .hero-identity span{font-size:8px}
 }
+
+
+/* Project identity stamps and full-bleed editorial artwork */
+.project-brand-stamp{
+  position:absolute;top:18px;left:20px;z-index:3;
+  display:flex;align-items:center;gap:9px;
+  padding:9px 12px;border:1px solid rgba(255,255,255,.34);
+  background:rgba(15,24,34,.72);backdrop-filter:blur(10px);
+  color:#fff;font-family:var(--sans);text-shadow:none;
+}
+.project-brand-stamp b{font:700 15px/1 var(--sans);letter-spacing:.04em}
+.project-brand-stamp small{font:8px/1.2 var(--mono);letter-spacing:.13em;color:rgba(255,255,255,.78)}
+.nasa-stamp b{font-style:italic;letter-spacing:-.08em}
+.bridge-stamp{left:auto;right:20px}
+.bridge-stamp b{font:italic 18px/1 var(--serif);letter-spacing:0}
+.bridge-art{isolation:isolate;background:#0b1d2c}
+.bridge-art:before{z-index:1;background:linear-gradient(0deg,rgba(5,15,24,.58),transparent 55%,rgba(5,15,24,.08))}
+.bridge-art-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .7s}
+.project-card:hover .bridge-art-image{transform:scale(1.035)}
+.bridge-art-label{z-index:2;text-shadow:0 2px 8px #07111b}
+.article-visual{isolation:isolate;background:#5c4a3b}
+.article-wallpaper{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.78;filter:sepia(.16) saturate(.78)}
+.article-visual:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(29,25,22,.68),rgba(29,25,22,.18) 68%,rgba(29,25,22,.32))}
+.article-visual:after{z-index:1}
+.article-number,.article-quote,.article-visual-foot{position:relative;z-index:2;text-shadow:0 2px 12px rgba(0,0,0,.32)}
+.article-quote em{color:#f0d7b3}
+@media(max-width:760px){
+  .project-brand-stamp{top:13px;left:13px;padding:8px 10px}
+  .bridge-stamp{left:auto;right:13px}
+}
