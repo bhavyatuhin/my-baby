@@ -398,6 +398,26 @@ function App() {
               </a>
             </div>
           </article>
+
+
+          <article className="liminal-feature boardscope-feature">
+            <div className="boardscope-art" aria-hidden="true">
+              <span className="liminal-art-kicker">A COLLABORATIVE DIGITAL PROJECT</span>
+              <span className="boardscope-wordmark">Board<span>Scope</span><i>.</i></span>
+              <span className="liminal-art-foot">Ideas into working products</span>
+            </div>
+            <div className="liminal-copy">
+              <p className="eyebrow">Co-founder · Collaborative builder</p>
+              <h3>BoardScope</h3>
+              <p className="liminal-byline">Co-founded and built collaboratively</p>
+              <p>
+                A collaborative website project co-founded by Bhavya Thakor. Built through shared ideas, product decisions and hands-on development.
+              </p>
+              <a className="text-link" href="https://boardscope.vercel.app/" target="_blank" rel="noreferrer">
+                Visit BoardScope <ExternalLink size={16} />
+              </a>
+            </div>
+          </article>
         </section>
 
         <section className="section research-section" id="research">
