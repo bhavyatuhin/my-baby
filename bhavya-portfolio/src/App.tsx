@@ -348,7 +348,7 @@ function App() {
 
               {expandedProject === 'bridge' && (
                 <div className="project-detail">
-                  <div>
+                  <div className="project-detail-copy">
                     <span className="detail-label">The project</span>
                     <p>
                       BANGUJ Bridge / Veritas AI is one project: an AI-powered multilingual disaster-intelligence initiative. The portfolio presents the project under this combined name.
@@ -364,19 +364,18 @@ function App() {
                     >
                       Visit project <ExternalLink size={16} />
                     </a>
-                                    <div className="project-evidence">
-                    <span className="detail-label">Project recognition</span>
-                    <a
-                      className="text-link"
-                      href="/assets/veritas-ai-award.jpg.pdf"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      View Veritas AI award certificate <ExternalLink size={16} />
-                    </a>
+                    <div className="project-evidence">
+                      <span className="detail-label">Project recognition</span>
+                      <a
+                        className="text-link"
+                        href="/assets/veritas-ai-award.jpg.pdf"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        View Veritas AI award certificate <ExternalLink size={16} />
+                      </a>
+                    </div>
                   </div>
-                </div>
-
                   <div className="project-expanded-visual bridge-expanded">
                     <div className="bridge-mini">
                       <span>બાંગુજ</span>
