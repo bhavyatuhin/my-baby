@@ -1641,3 +1641,31 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--signal);outline-off
   .project-brand-stamp{top:13px;left:13px;padding:8px 10px}
   .bridge-stamp{left:auto;right:13px}
 }
+
+
+/* Portrait image: preserve the complete photograph, especially on phones. */
+.hero-portrait{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+  object-position:center top;
+}
+.portrait-wrap{overflow:visible}
+@media(max-width:760px){
+  .portrait-wrap{
+    width:min(100%,420px);
+    max-width:420px;
+    margin:0 auto;
+    transform:none;
+    filter:drop-shadow(8px 12px 0 rgba(0,0,0,.12));
+  }
+  .hero-portrait{
+    width:100%;
+    height:auto;
+    max-height:none;
+    object-fit:contain;
+    object-position:center top;
+  }
+}
