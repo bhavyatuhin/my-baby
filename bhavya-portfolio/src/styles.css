@@ -313,3 +313,50 @@ button:focus-visible,a:focus-visible{outline:2px solid #315b83;outline-offset:4p
 .boardscope-wordmark span{font-weight:400;color:#c7dced}
 .boardscope-wordmark i{font-style:normal;color:#8db6d7}
 @media(max-width:650px){.boardscope-art{min-height:220px}}
+
+/* Interactive portfolio experience: scroll progress, chapter reveals and venture cards */
+html{scroll-behavior:smooth}
+.reading-progress{position:fixed;z-index:40;top:0;left:0;right:0;height:3px;background:transparent;pointer-events:none}
+.reading-progress span{display:block;height:100%;background:linear-gradient(90deg,#4779a8,#9bbbd5);transition:width .08s linear}
+.hero{isolation:isolate}
+.hero:before{animation:hero-orbit 24s linear infinite}
+.hero:after{content:'';position:absolute;z-index:-1;width:260px;height:260px;right:7%;top:24%;border:1px solid rgba(71,121,168,.16);border-radius:50%;box-shadow:0 0 0 24px rgba(71,121,168,.025),0 0 0 48px rgba(71,121,168,.018);animation:hero-orbit 32s linear infinite reverse;pointer-events:none}
+@keyframes hero-orbit{to{transform:rotate(360deg)}}
+.hero-shortcuts{display:flex;flex-wrap:wrap;gap:9px;margin-top:32px}
+.hero-shortcuts button{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #d9e0e8;border-radius:5px;background:#fff;color:#31506f;font-size:10px;font-weight:600;cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.hero-shortcuts button span{font-size:9px;color:#7c91a7}
+.hero-shortcuts button:hover{transform:translateY(-3px);border-color:#8eabc6;background:#f1f6fa}
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].is-visible{opacity:1;transform:translateY(0)}
+.project-card[data-reveal],.liminal-feature[data-reveal],.interest-card[data-reveal]{transition-delay:.06s}
+.venture-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.venture-grid .liminal-feature{margin:0;grid-template-columns:1fr;grid-template-rows:230px 1fr;min-height:100%;transition:transform .35s,box-shadow .35s,border-color .35s}
+.venture-grid .liminal-feature:hover{transform:translateY(-7px);box-shadow:0 22px 48px rgba(23,37,56,.12);border-color:#b8c9d9}
+.venture-grid .liminal-art,.venture-grid .boardscope-art{min-height:230px}
+.venture-grid .liminal-copy{padding:30px;align-self:start}
+.venture-grid .liminal-copy h3{font-size:34px}
+.venture-grid .liminal-copy>p:not(.eyebrow):not(.liminal-byline){min-height:72px}
+.venture-grid .boardscope-feature{margin:0}
+.project-trigger{position:relative}
+.project-card.expanded{box-shadow:0 18px 42px rgba(23,37,56,.1);border-color:#b7c8d8}
+.project-card.expanded .round-arrow{transform:rotate(45deg);background:#315b83;color:#fff}
+.round-arrow{transition:transform .25s,background .25s,color .25s}
+.timeline-row[data-reveal]{transition-delay:.04s}
+.interest-card{transition:background .25s,transform .25s}
+.interest-card:hover{background:#f8fafc;transform:translateY(-4px)}
+.footer{position:relative}
+@media(max-width:900px){.venture-grid{gap:15px}.venture-grid .liminal-copy{padding:24px}}
+@media(max-width:650px){
+ .hero-shortcuts{gap:7px;margin-top:24px}
+ .hero-shortcuts button{font-size:9px;padding:9px}
+ .hero:after{width:170px;height:170px;right:-55px;top:18%}
+ .venture-grid{grid-template-columns:1fr;gap:16px}
+ .venture-grid .liminal-feature{grid-template-rows:205px auto}
+ .venture-grid .liminal-art,.venture-grid .boardscope-art{min-height:205px}
+ .venture-grid .liminal-copy>p:not(.eyebrow):not(.liminal-byline){min-height:0}
+}
+@media(prefers-reduced-motion:reduce){
+ [data-reveal]{opacity:1;transform:none;transition:none}
+ .hero:before,.hero:after{animation:none}
+ .reading-progress span{transition:none}
+}
