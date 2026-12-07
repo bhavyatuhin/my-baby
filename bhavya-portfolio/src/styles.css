@@ -26,3 +26,19 @@
   z-index: 1;
   pointer-events: none;
 }
+
+
+/* Founded & built — Liminal */
+.liminal-section{background:#d9cbb7}
+.liminal-feature{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;background:var(--paper);border:1px solid rgba(56,43,37,.12);min-height:340px}
+.liminal-art{min-height:340px;padding:28px;background:radial-gradient(ellipse at 50% 45%,#7e7965 0,#4a493d 35%,#262c27 100%);color:#eee5d5;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.liminal-art:before,.liminal-art:after{content:'';position:absolute;border:1px solid rgba(239,229,213,.25);border-radius:50%;width:380px;height:190px;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-24deg)}
+.liminal-art:after{width:300px;height:270px;transform:translate(-50%,-50%) rotate(35deg);border-color:rgba(239,229,213,.14)}
+.liminal-art-kicker,.liminal-art-foot{font-size:8px;letter-spacing:.17em;text-transform:uppercase;z-index:1}
+.liminal-wordmark{font:italic clamp(58px,8vw,100px)/1 var(--serif);letter-spacing:-.07em;text-align:center;z-index:1}
+.liminal-wordmark span{color:#c6b58d}
+.liminal-copy{padding:48px;align-self:center}
+.liminal-copy h3{font:500 clamp(36px,4vw,52px)/1.1 var(--serif);letter-spacing:-.045em;margin:0 0 12px}
+.liminal-byline{font-size:10px;letter-spacing:.07em;color:var(--olive);margin:0 0 22px}
+.liminal-copy>p:not(.eyebrow):not(.liminal-byline){font-size:12px;line-height:1.9;color:#62564b;margin:0 0 24px;max-width:390px}
+@media(max-width:650px){.liminal-feature{grid-template-columns:1fr}.liminal-art{min-height:230px}.liminal-copy{padding:30px}}
