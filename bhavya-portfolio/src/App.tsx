@@ -191,17 +191,20 @@ function App() {
         
 
            
-              <p className="eyebrow">Curiosity · creativity · direction</p>
+              <p className="eyebrow">Student · researcher · builder · storyteller</p>
               <h1>
-                Bhavya
+                Curious by nature.
                 <br />
-                <em>Thakor.</em>
+                <em>Driven by ideas.</em>
               </h1>
               <p className="hero-intro">
-                An ambitious mind, always learning, exploring possibilities and making room for the life happening along the way.
+                I’m Bhavya Thakor — exploring the places where research, technology, writing and leadership meet, and turning the questions that interest me into work I can share.
               </p>
+              <div className="hero-identity" aria-label="Areas of interest">
+                <span>Research & inquiry</span><span>Technology & ideas</span><span>Writing & expression</span><span>Music & creativity</span>
+              </div>
               <button className="text-link" onClick={() => jump('work')}>
-                Explore my work <ArrowDownRight size={18} />
+                Explore selected work <ArrowDownRight size={18} />
               </button>
               <div className="hero-shortcuts" aria-label="Explore portfolio sections">
                 <button onClick={() => jump('work')}><span>01</span> Projects <ArrowUpRight size={14} /></button>
