@@ -52,6 +52,7 @@ function App() {
   const [modal, setModal] = useState<ModalItem>(null);
   const [scrolled, setScrolled] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [researchFilter, setResearchFilter] = useState<'all' | 'research' | 'creative'>('all');
 
   useEffect(() => {
     const onScroll = () => {
@@ -468,8 +469,14 @@ function App() {
             <p>Research begins with a question. Writing gives that question room to become an argument, a story or a perspective worth sharing.</p>
             <div className="research-topics"><span>Society & safety</span><span>Technology</span><span>Human experience</span><span>Creative writing</span></div>
           </div>
+          <div className="research-filter" role="group" aria-label="Filter writing and research">
+            <span>Explore by format</span>
+            <button className={researchFilter === 'all' ? 'active' : ''} onClick={() => setResearchFilter('all')} aria-pressed={researchFilter === 'all'}>All work</button>
+            <button className={researchFilter === 'research' ? 'active' : ''} onClick={() => setResearchFilter('research')} aria-pressed={researchFilter === 'research'}>Research</button>
+            <button className={researchFilter === 'creative' ? 'active' : ''} onClick={() => setResearchFilter('creative')} aria-pressed={researchFilter === 'creative'}>Creative writing</button>
+          </div>
 
-          <div className="publication-feature">
+          <div className={`publication-feature research-item ${researchFilter === 'research' ? 'is-filtered-out' : ''}`}>
             <button
               className="book-cover-button"
               onClick={() =>
@@ -505,7 +512,7 @@ function App() {
             </div>
           </div>
 
-          <div className="article-feature">
+          <div className={`article-feature research-item ${researchFilter === 'creative' ? 'is-filtered-out' : ''}`}>
             <div className="article-visual">
               <span className="article-number">ESSAY / 01</span>
               <span className="article-quote">
