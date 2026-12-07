@@ -459,10 +459,15 @@ function App() {
         <section className="section research-section" id="research">
           <SectionIntro
             number="03"
-            kicker="Ideas in print"
-            title="Research & publications"
-            note="Writing, inquiry and ideas shared beyond the page."
+            kicker="The research desk"
+            title="Questions worth exploring."
+            note="A growing collection of research, writing and longer-form creative work — presented with context, not just links."
           />
+          <div className="research-manifesto">
+            <span className="research-manifesto-label">A note on the work</span>
+            <p>Research begins with a question. Writing gives that question room to become an argument, a story or a perspective worth sharing.</p>
+            <div className="research-topics"><span>Society & safety</span><span>Technology</span><span>Human experience</span><span>Creative writing</span></div>
+          </div>
 
           <div className="publication-feature">
             <button
@@ -486,13 +491,13 @@ function App() {
             </button>
 
             <div className="publication-copy">
-              <p className="eyebrow">Book · Wattpad</p>
+              <p className="eyebrow">Creative writing · Book · Wattpad</p>
               <h3>
                 Drifted <em>— From Lost to Self-Directed</em>
               </h3>
               <p className="byline">Written by Bhavya Thakor</p>
               <p>
-                The original cover and reading link for Bhavya’s book. The work is presented with its own identity and without an invented synopsis.
+                A creative writing project by Bhavya Thakor. The book is presented with its original title, cover and reading link; no synopsis or plot details are invented here.
               </p>
               <a className="text-link" href={links.drifted} target="_blank" rel="noreferrer">
                 Read on Wattpad <ExternalLink size={16} />
@@ -512,7 +517,7 @@ function App() {
             </div>
 
             <div className="article-copy">
-              <p className="eyebrow">Article · WordPress</p>
+              <p className="eyebrow">Research & commentary · Article</p>
               <h3>Protected on Paper, Vulnerable in Practice: India’s Women’s Safety Crisis</h3>
               <p className="byline">By Bhavya Thakor · BhavyaAI</p>
               <p>
