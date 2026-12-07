@@ -426,6 +426,7 @@ function App() {
               </a>
             </div>
           </article>
+          <article className="liminal-feature boardscope-feature">
             <div className="boardscope-art" aria-hidden="true">
               <span className="liminal-art-kicker">A COLLABORATIVE DIGITAL PROJECT</span>
               <span className="boardscope-wordmark">Board<span>Scope</span><i>.</i></span>
