@@ -51,10 +51,13 @@ function App() {
   const [expandedProject, setExpandedProject] = useState<string | null>(null);
   const [modal, setModal] = useState<ModalItem>(null);
   const [scrolled, setScrolled] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 70);
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      setScrollProgress(scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0);
       const ids = ['home', 'work', 'liminal', 'research', 'credentials', 'speaking', 'interests', 'about'];
       let current = 'home';
 
@@ -72,6 +75,24 @@ function App() {
     onScroll();
 
     return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => {
+    const targets = document.querySelectorAll(
+      '.section-intro, .project-card, .liminal-feature, .publication-feature, .article-feature, .timeline-row, .speaking-feature, .interest-card, .appointment-evidence, .about-main'
+    );
+    targets.forEach((target) => target.setAttribute('data-reveal', ''));
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      }),
+      { threshold: 0.12, rootMargin: '0px 0px -35px 0px' }
+    );
+    targets.forEach((target) => observer.observe(target));
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => {
@@ -107,6 +128,7 @@ function App() {
 
   return (
     <>
+      <div className="reading-progress" aria-hidden="true"><span style={{ width: `${scrollProgress}%` }} /></div>
       <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
         <a
           className="wordmark"
@@ -180,6 +202,11 @@ function App() {
               <button className="text-link" onClick={() => jump('work')}>
                 Explore my work <ArrowDownRight size={18} />
               </button>
+              <div className="hero-shortcuts" aria-label="Explore portfolio sections">
+                <button onClick={() => jump('work')}><span>01</span> Projects <ArrowUpRight size={14} /></button>
+                <button onClick={() => jump('liminal')}><span>02</span> Websites <ArrowUpRight size={14} /></button>
+                <button onClick={() => jump('research')}><span>03</span> Writing <ArrowUpRight size={14} /></button>
+              </div>
             </div>
           </div>
 
@@ -375,6 +402,7 @@ function App() {
             note="Independent and collaborative websites founded, shaped and built through hands-on work."
           />
 
+          <div className="venture-grid">
           <article className="liminal-feature">
             <div className="liminal-art" aria-hidden="true">
               <span className="liminal-art-kicker">AN INDEPENDENT WEBSITE</span>
@@ -398,9 +426,6 @@ function App() {
               </a>
             </div>
           </article>
-
-
-          <article className="liminal-feature boardscope-feature">
             <div className="boardscope-art" aria-hidden="true">
               <span className="liminal-art-kicker">A COLLABORATIVE DIGITAL PROJECT</span>
               <span className="boardscope-wordmark">Board<span>Scope</span><i>.</i></span>
@@ -418,6 +443,7 @@ function App() {
               </a>
             </div>
           </article>
+          </div>
         </section>
 
         <section className="section research-section" id="research">
