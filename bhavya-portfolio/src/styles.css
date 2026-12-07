@@ -302,3 +302,14 @@ button:focus-visible,a:focus-visible{outline:2px solid #315b83;outline-offset:4p
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+
+
+/* BoardScope — second entry in Founded & built */
+.boardscope-feature{margin-top:22px}
+.boardscope-art{min-height:320px;padding:30px;background:linear-gradient(135deg,#142b43,#244e70 58%,#477da4);color:#fff;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.boardscope-art:before,.boardscope-art:after{content:'';position:absolute;border:1px solid rgba(255,255,255,.2);border-radius:50%;width:360px;height:190px;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-28deg)}
+.boardscope-art:after{width:270px;height:260px;transform:translate(-50%,-50%) rotate(34deg);border-color:rgba(255,255,255,.12)}
+.boardscope-wordmark{z-index:1;text-align:center;font:700 clamp(38px,5vw,66px)/1 'Inter',sans-serif;letter-spacing:-.065em}
+.boardscope-wordmark span{font-weight:400;color:#c7dced}
+.boardscope-wordmark i{font-style:normal;color:#8db6d7}
+@media(max-width:650px){.boardscope-art{min-height:220px}}
