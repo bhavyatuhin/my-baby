@@ -434,6 +434,60 @@ function App() {
             </article>
           </div>
 
+            <article className={`project-card ${expandedProject === 'bhavtu' ? 'expanded' : ''}`}>
+              <button
+                className="project-trigger"
+                onClick={() => setExpandedProject(expandedProject === 'bhavtu' ? null : 'bhavtu')}
+                aria-expanded={expandedProject === 'bhavtu'}
+              >
+                <div className="project-image wfeo-art">
+                  <span className="wfeo-art-overline">COMMUNITY RESILIENCE / DIGITAL PROJECT</span>
+                  <span className="wfeo-art-mark">Bhav<span>Tu</span></span>
+                  <span className="wfeo-art-caption">FLOOD RESILIENCE · ESSENTIAL SERVICES</span>
+                  <span className="image-index">03 / RESILIENCE</span>
+                </div>
+                <div className="project-heading">
+                  <div>
+                    <p className="eyebrow">Flood resilience · Community access</p>
+                    <h3>BhavTu</h3>
+                  </div>
+                  <span className="round-arrow"><ArrowUpRight /></span>
+                </div>
+                <p className="project-summary">
+                  A digital project exploring flood resilience and access to essential services.
+                </p>
+                <p className="founders">Project · Competition submission not yet recorded</p>
+              </button>
+
+              {expandedProject === 'bhavtu' && (
+                <div className="project-detail">
+                  <div>
+                    <span className="detail-label">The project</span>
+                    <p>
+                      BhavTu focuses on flood resilience and the challenge of accessing essential services. It is presented here as an independent project, with no competition participation, award or certificate claimed.
+                    </p>
+                    <div className="case-study-grid">
+                      <div className="case-study-block">
+                        <span className="detail-label">Focus</span>
+                        <p>Flood resilience and essential-service access.</p>
+                      </div>
+                      <div className="case-study-block">
+                        <span className="detail-label">Project status</span>
+                        <p>Project added to the portfolio. Competition details and recognition can be added if submitted or awarded later.</p>
+                      </div>
+                    </div>
+                    <a className="text-link" href="https://wfeo.vercel.app/" target="_blank" rel="noreferrer">
+                      Visit BhavTu <ExternalLink size={16} />
+                    </a>
+                  </div>
+                  <div className="project-expanded-visual wfeo-expanded-visual">
+                    <div className="wfeo-expanded-mark">Bhav<span>Tu</span></div>
+                    <span>Flood resilience · Essential-service access</span>
+                  </div>
+                </div>
+              )}
+            </article>
+
           <p className="section-footnote">
             Project descriptions are concise portfolio summaries; the linked project pages contain the project interfaces and further detail.
           </p>
