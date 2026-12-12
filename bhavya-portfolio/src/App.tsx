@@ -432,8 +432,6 @@ function App() {
                 </div>
               )}
             </article>
-          </div>
-
             <article className={`project-card ${expandedProject === 'bhavtu' ? 'expanded' : ''}`}>
               <button
                 className="project-trigger"
@@ -487,6 +485,9 @@ function App() {
                 </div>
               )}
             </article>
+          </div>
+
+
 
           <p className="section-footnote">
             Project descriptions are concise portfolio summaries; the linked project pages contain the project interfaces and further detail.
